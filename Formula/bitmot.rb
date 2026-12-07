@@ -5,7 +5,7 @@
 class Bitmot < Formula
   desc "Publish local services to public io1.io URLs"
   homepage "https://bitmot.com"
-  version "1.0.77"
+  version "1.0.78"
   license "MIT"
 
   on_macos do
@@ -13,23 +13,23 @@ class Bitmot < Formula
     # on_macos so the formula keeps its Linux support.
     depends_on macos: :sonoma
     on_arm do
-      url "https://bitmot.com/download/releases/1.0.77/bitmot-macos-arm64.tar.gz"
-      sha256 "cedfb1dc02418011ddb14e46441765893d7c539130d7cdd95b5ae02ca401efe4"
+      url "https://bitmot.com/download/releases/1.0.78/bitmot-macos-arm64.tar.gz"
+      sha256 "16950f675db9032c70e930e83a5d895072264af2a2c16056adb84642ec21b98b"
     end
     on_intel do
-      url "https://bitmot.com/download/releases/1.0.77/bitmot-macos-x86_64.tar.gz"
-      sha256 "2c11a28f718040f16c0eb75783513be41a256f062b995b07c7c3bb909e6fbfea"
+      url "https://bitmot.com/download/releases/1.0.78/bitmot-macos-x86_64.tar.gz"
+      sha256 "347ff443dcb1444bad3bcc311282e1620ec1695248cf72e8f097a29a260b6a59"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://bitmot.com/download/releases/1.0.77/bitmot-linux-aarch64.tar.gz"
-      sha256 "df6f6b81133a05794e0054f43045fd7ca9bf329d9693cce528fd0d621a9de7b4"
+      url "https://bitmot.com/download/releases/1.0.78/bitmot-linux-aarch64.tar.gz"
+      sha256 "b02ddf3031ab11f36f92ae96b9abb8329105b073c6d1f073849d34835122c898"
     end
     on_intel do
-      url "https://bitmot.com/download/releases/1.0.77/bitmot-linux-x86_64.tar.gz"
-      sha256 "d5aa9843e81e5b6e56c052520d9a858417d88fdb1179a5b38b87d5cfc26c7b00"
+      url "https://bitmot.com/download/releases/1.0.78/bitmot-linux-x86_64.tar.gz"
+      sha256 "e104909f303eaee91caff82e7caf7a39c2801bbba158d635925bdf0707b875ac"
     end
   end
 
