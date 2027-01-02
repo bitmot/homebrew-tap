@@ -5,7 +5,7 @@
 class Io1bd < Formula
   desc "Build server for io1: builds and serves sites whose recipes live in console Projects"
   homepage "https://bitmot.com"
-  version "1.0.84"
+  version "1.0.85"
   license "MIT"
 
   on_macos do
@@ -13,23 +13,23 @@ class Io1bd < Formula
     # on_macos so the formula keeps its Linux support.
     depends_on macos: :sonoma
     on_arm do
-      url "https://bitmot.com/download/releases/1.0.84/io1bd-macos-arm64.tar.gz"
-      sha256 "870a6021efcc9f28ae221eb3825ad3bc3fca489d248d2413c5f647f8d1a6fe9a"
+      url "https://bitmot.com/download/releases/1.0.85/io1bd-macos-arm64.tar.gz"
+      sha256 "96e31db7a1f1a1738607e61a2bd01bd26aa2e3266f55aee8b974c6e82da1d7a2"
     end
     on_intel do
-      url "https://bitmot.com/download/releases/1.0.84/io1bd-macos-x86_64.tar.gz"
-      sha256 "0ed2497255c544a23d8614b8f52cb5a90ea38546a0786f8d1acb08ea7195147e"
+      url "https://bitmot.com/download/releases/1.0.85/io1bd-macos-x86_64.tar.gz"
+      sha256 "d2acfd67a3230e92abc1c2ed8dc3d8b159e3f4c9aedcfa6eac18bed6d115e03e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://bitmot.com/download/releases/1.0.84/io1bd-linux-aarch64.tar.gz"
-      sha256 "f67df241dfa43c11b171def58ffea500487042f445af40fdff0a391537b2633d"
+      url "https://bitmot.com/download/releases/1.0.85/io1bd-linux-aarch64.tar.gz"
+      sha256 "506726b703b37d866eb583459405167fa433aa0bbb9252c4c1c37e9b7e22b223"
     end
     on_intel do
-      url "https://bitmot.com/download/releases/1.0.84/io1bd-linux-x86_64.tar.gz"
-      sha256 "db37f948154b699029a4f49fa98745fddd83934fc0489cd1c1f87556d537bc15"
+      url "https://bitmot.com/download/releases/1.0.85/io1bd-linux-x86_64.tar.gz"
+      sha256 "e4cfcc669cf06813b6e7f2174fe15d0b0f2eed5538056e405a95aab15c256c45"
     end
   end
 
